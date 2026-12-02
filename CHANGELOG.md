@@ -1,5 +1,9 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/totalRP3_UnitFrames/releases)
 
+# 1.1.5
+
+12.1.7 toc update
+
 # 1.1.4e
 
 Fix to spontaneous exploding of server name API in Forever client
